@@ -9,9 +9,9 @@ and web programming concepts.
 ## Questions Covered
 
 - Question 1 – URL Parsing
-- Question 2 – [Question 2 topic]
+- Question 2 – Student Login and Univerity Database
 - Question 3 – Java Servlet
-- Question 4 – [Question 4 topic]
+- Question 4 – App Configuration
 - Question 5 – JSP / Web Application
 - Question 6 – Servlet Lifecycle
 - Question 7 – Book Management Web Application
