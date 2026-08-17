@@ -1,5 +1,5 @@
 # Advanced Programming CAT
-NAME:JEREREMY WAWERU -SCT221-0597/2023
+NAME:JEREMY WAWERU -SCT221-0597/2023
 ## Description
 
 This repository contains my solutions for the Advanced Programming CAT. 
